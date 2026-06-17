@@ -1,0 +1,36 @@
+{
+  "name": "cognify-ux-audit",
+  "version": "1.0.0",
+  "description": "Automated browser-based UI/UX audit tool with Claude Vision analysis",
+  "type": "module",
+  "bin": {
+    "ux-audit": "ux-audit.mjs"
+  },
+  "scripts": {
+    "start": "node ux-audit.mjs",
+    "audit": "node ux-audit.mjs",
+    "postinstall": "playwright install chromium"
+  },
+  "keywords": [
+    "ux",
+    "audit",
+    "accessibility",
+    "playwright",
+    "claude",
+    "ai",
+    "web-vitals",
+    "screenshots"
+  ],
+  "author": "Cognify Partners Ltd",
+  "license": "MIT",
+  "homepage": "https://labs.cognifypartners.ai/tools/ux-audit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/opsCognify/cognify-ux-audit.git"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.50.0"
+  }
+}

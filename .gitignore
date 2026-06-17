@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+
+# Audit output
+output/
+
+# OS / editor
+.DS_Store
+*.log
