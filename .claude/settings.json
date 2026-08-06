@@ -1,9 +1,7 @@
 {
   "permissions": {
     "additionalDirectories": [
-      "C:\\ClaudeAutomation\\cognifyWorkspace\\tasks",
-      "C:\\ClaudeAutomation\\cognifyWorkspace\\plans",
-      "C:\\ClaudeAutomation\\cognifyWorkspace\\scripts\\tasks-export"
+      "C:\\ClaudeAutomation\\cognifyWorkspace\\plans"
     ]
   }
 }
